@@ -1256,6 +1256,7 @@ name = "solidity_compiler_cli"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "hex",
  "resolc",
  "serde_json",
 ]
